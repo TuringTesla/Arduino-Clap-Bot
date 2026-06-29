@@ -1,0 +1,22 @@
+Arduino sound sensor → Arduino nano
+
++ → 5V
+G → GND
+A0 → Pin 8
+
+L298N Motor Driver → Arduino nano
+
+IN1 → Pin 4
+IN2 → Pin 5
+IN3 → Pin 6
+IN4 → Pin 7
+
+L298N Motor Driver
+
+12V → Battery + and Arduino VIN
+GND → Battery − and Arduino GND
+
+Motors
+
+Motor A → OUT1, OUT2
+Motor B → OUT3, OUT4
